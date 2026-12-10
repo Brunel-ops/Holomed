@@ -1,0 +1,11 @@
+MCD Holomed
+
+Publication (id; doi; pmid; arxiv_id; title; publication_date; publication_url; original_text; collection_date; completeness_score)
+Source (id; name; reliability_score; src_type)
+PublicatioSource (publication_id; src_id; src_url; collected_at)
+Author (id; name; speciality)
+PublicatinAuthor (publication_id; author_id)
+Technology (id; name)
+Resume_text (id; publication_id: resume_original; resume_IA)
+Organization (id; name; country; type; date_publication; user_like)
+TechnologyCategorie (id; technology_name; classe)
